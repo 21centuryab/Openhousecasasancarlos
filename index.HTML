@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OPEN HOUSE | CASA SAN CARLOS | CENTURY 21 A&B</title>
+
+<meta name="description" content="Open House exclusivo de Casa San Carlos con CENTURY 21 A&B en La Paz, Baja California Sur.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+<style>
+
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--gold:#C9A227;
+--black:#0d0d0d;
+--dark:#171717;
+--white:#ffffff;
+--gray:#bdbdbd;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:var(--black);
+color:var(--white);
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+section{
+padding:90px 0;
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+position:relative;
+min-height:100vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.72)),
+url('CASASANCARLOS.png')
+center center/cover no-repeat fixed;
+overflow:hidden;
+}
+
+.hero::before{
+content:'';
+position:absolute;
+inset:0;
+background:linear-gradient(120deg,rgba(201,162,39,.12),transparent);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:760px;
+}
+
+.tag{
+display:inline-block;
+padding:10px 18px;
+border-radius:50px;
+border:1px solid rgba(201,162,39,.45);
+background:rgba(201,162,39,.12);
+color:var(--gold);
+margin-bottom:25px;
+letter-spacing:2px;
+font-size:.9rem;
+}
+
+.hero h1{
+font-size:5rem;
+line-height:1;
+font-weight:800;
+margin-bottom:20px;
+}
+
+.hero h2{
+font-size:2rem;
+font-weight:500;
+margin-bottom:30px;
+}
+
+.hero-info{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+margin-bottom:30px;
+}
+
+.hero-info div{
+display:flex;
+align-items:center;
+gap:10px;
+color:#ddd;
+}
+
+.hero-info i{
+color:var(--gold);
+}
+
+/* ========================= */
+/* ASESOR */
+/* ========================= */
+
+.advisor-box{
+margin-bottom:35px;
+display:flex;
+flex-direction:column;
+gap:14px;
+padding:22px 26px;
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.08);
+border-radius:22px;
+backdrop-filter:blur(6px);
+max-width:420px;
+}
+
+.advisor-item{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:1rem;
+color:#f5f5f5;
+}
+
+.advisor-item i{
+color:var(--gold);
+font-size:1.1rem;
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+.hero-buttons{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.btn{
+padding:18px 30px;
+border-radius:50px;
+font-weight:700;
+display:inline-flex;
+align-items:center;
+gap:10px;
+transition:.35s ease;
+letter-spacing:.5px;
+}
+
+.btn-primary{
+background:var(--gold);
+color:#111;
+border:none;
+cursor:pointer;
+}
+
+.btn-primary:hover{
+transform:translateY(-4px);
+box-shadow:0 10px 25px rgba(201,162,39,.35);
+}
+
+.btn-secondary{
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.15);
+backdrop-filter:blur(6px);
+}
+
+.btn-secondary:hover{
+border-color:var(--gold);
+color:var(--gold);
+}
+
+/* ========================= */
+/* COUNTDOWN */
+/* ========================= */
+
+.countdown{
+margin-top:55px;
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.count-box{
+width:110px;
+height:110px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+backdrop-filter:blur(5px);
+}
+
+.count-box span{
+font-size:2rem;
+font-weight:700;
+color:var(--gold);
+}
+
+.count-box small{
+margin-top:5px;
+color:#ddd;
+}
+
+/* ========================= */
+/* PROPERTY */
+/* ========================= */
+
+.property{
+background:var(--dark);
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-size:2.8rem;
+margin-bottom:15px;
+}
+
+.section-title p{
+max-width:760px;
+margin:auto;
+line-height:1.8;
+color:var(--gray);
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.feature-card{
+background:#1c1c1c;
+padding:35px;
+border-radius:24px;
+text-align:center;
+border:1px solid rgba(255,255,255,.05);
+transition:.35s ease;
+}
+
+.feature-card:hover{
+transform:translateY(-6px);
+border-color:rgba(201,162,39,.45);
+}
+
+.feature-card i{
+font-size:2rem;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.feature-card h3{
+margin-bottom:10px;
+}
+
+.feature-card p{
+color:#ccc;
+line-height:1.7;
+}
+
+.description{
+margin-top:55px;
+line-height:1.9;
+color:#d5d5d5;
+font-size:1.05rem;
+}
+
+/* ========================= */
+/* EVENT */
+/* ========================= */
+
+.event-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.event-card{
+background:#181818;
+padding:40px 30px;
+border-radius:24px;
+border:1px solid rgba(255,255,255,.05);
+transition:.35s ease;
+}
+
+.event-card:hover{
+transform:translateY(-6px);
+border-color:rgba(201,162,39,.45);
+}
+
+.event-card i{
+font-size:2rem;
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.event-card h3{
+margin-bottom:15px;
+}
+
+.event-card p{
+line-height:1.8;
+color:#d1d1d1;
+}
+
+/* ========================= */
+/* MAP */
+/* ========================= */
+
+.map-container{
+overflow:hidden;
+border-radius:30px;
+border:2px solid rgba(201,162,39,.2);
+box-shadow:0 15px 45px rgba(0,0,0,.35);
+}
+
+.map-container iframe{
+width:100%;
+height:500px;
+border:0;
+}
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+.form-section{
+background:linear-gradient(to bottom,#111,#1a1a1a);
+}
+
+.form-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.form-content h2{
+font-size:3rem;
+margin-bottom:25px;
+}
+
+.form-content p{
+line-height:1.8;
+color:#d5d5d5;
+margin-bottom:35px;
+}
+
+.info-box{
+margin-top:40px;
+padding:30px;
+border-radius:24px;
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.06);
+}
+
+.info-item{
+display:flex;
+align-items:center;
+gap:14px;
+margin-bottom:18px;
+}
+
+.info-item:last-child{
+margin-bottom:0;
+}
+
+.info-item i{
+color:var(--gold);
+font-size:1.2rem;
+}
+
+/* ========================= */
+/* FORM PREMIUM */
+/* ========================= */
+
+.premium-form{
+background:#151515;
+padding:40px;
+border-radius:30px;
+border:1px solid rgba(255,255,255,.05);
+box-shadow:0 15px 45px rgba(0,0,0,.35);
+}
+
+.premium-form h3{
+font-size:1.8rem;
+margin-bottom:30px;
+}
+
+.input-group{
+margin-bottom:22px;
+}
+
+.input-group label{
+display:block;
+margin-bottom:10px;
+font-weight:600;
+color:#e8e8e8;
+}
+
+.input-group input{
+width:100%;
+padding:18px 20px;
+border:none;
+outline:none;
+border-radius:16px;
+background:#222;
+color:#fff;
+font-family:'Montserrat',sans-serif;
+font-size:1rem;
+border:1px solid transparent;
+transition:.3s ease;
+}
+
+.input-group input:focus{
+border-color:var(--gold);
+box-shadow:0 0 0 4px rgba(201,162,39,.12);
+}
+
+.success-message{
+display:none;
+margin-top:25px;
+padding:18px;
+border-radius:16px;
+background:rgba(201,162,39,.12);
+border:1px solid rgba(201,162,39,.35);
+text-align:center;
+font-weight:600;
+}
+
+/* ========================= */
+/* PRIVATE VISIT */
+/* ========================= */
+
+.private-visit{
+background:
+linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.78)),
+url('CASASANCARLOS.png')
+center center/cover no-repeat fixed;
+text-align:center;
+}
+
+.private-visit h2{
+font-size:3rem;
+margin-bottom:25px;
+}
+
+.private-visit p{
+max-width:700px;
+margin:auto;
+line-height:1.8;
+color:#ddd;
+margin-bottom:35px;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+background:#0a0a0a;
+padding:70px 0 30px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:40px;
+margin-bottom:40px;
+}
+
+.footer-brand h2{
+color:var(--gold);
+margin-bottom:20px;
+}
+
+.footer-brand p{
+line-height:1.8;
+color:#bbb;
+}
+
+.footer-links a{
+display:block;
+margin-bottom:14px;
+color:#ccc;
+transition:.3s;
+}
+
+.footer-links a:hover{
+color:var(--gold);
+}
+
+.copyright{
+border-top:1px solid rgba(255,255,255,.05);
+padding-top:25px;
+text-align:center;
+color:#888;
+}
+
+/* ========================= */
+/* WHATSAPP FLOAT */
+/* ========================= */
+
+.whatsapp-float{
+position:fixed;
+right:25px;
+bottom:25px;
+width:65px;
+height:65px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:2rem;
+color:#fff;
+z-index:999;
+box-shadow:0 10px 25px rgba(0,0,0,.35);
+transition:.3s;
+}
+
+.whatsapp-float:hover{
+transform:scale(1.08);
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:992px){
+
+.hero h1{
+font-size:3.5rem;
+}
+
+.form-wrapper{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero,
+.private-visit{
+background-attachment:scroll;
+background-position:center center;
+}
+
+.hero h1{
+font-size:2.8rem;
+}
+
+.hero h2{
+font-size:1.3rem;
+}
+
+.section-title h2,
+.private-visit h2,
+.form-content h2{
+font-size:2rem;
+}
+
+.btn{
+width:100%;
+justify-content:center;
+}
+
+.count-box{
+width:90px;
+height:90px;
+}
+
+.count-box span{
+font-size:1.5rem;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="container hero-content">
+
+<div class="tag">
+CENTURY 21 A&B · OPEN HOUSE EXCLUSIVO
+</div>
+
+<h1>OPEN HOUSE</h1>
+
+<h2>Casa San Carlos</h2>
+
+<div class="hero-info">
+
+<div>
+<i class="fa-solid fa-calendar-days"></i>
+23 de Mayo
+</div>
+
+<div>
+<i class="fa-solid fa-clock"></i>
+10:00 AM - 1:00 PM
+</div>
+
+<div>
+<i class="fa-solid fa-location-dot"></i>
+La Paz, Baja California Sur
+</div>
+
+</div>
+
+<div class="advisor-box">
+
+<div class="advisor-item">
+<i class="fa-solid fa-user-tie"></i>
+<span><strong>Asesor/Broker:</strong> Carmen Duran</span>
+</div>
+
+<div class="advisor-item">
+<i class="fa-solid fa-phone"></i>
+<span><strong>Contacto:</strong> (612) 127 3033</span>
+</div>
+
+</div>
+
+<div class="hero-buttons">
+
+<a href="#confirmacion" class="btn btn-primary">
+<i class="fa-solid fa-check"></i>
+CONFIRMAR ASISTENCIA
+</a>
+
+<a href="#mapa" class="btn btn-secondary">
+<i class="fa-solid fa-map-location-dot"></i>
+VER UBICACIÓN
+</a>
+
+<a
+href="https://ayb-century-21.easybroker.com/property/casa-en-venta-en-la-pitahaya?agent=administracion_c21ayb&lang=es"
+target="_blank"
+class="btn btn-secondary"
+>
+<i class="fa-solid fa-house"></i>
+MÁS INFORMACIÓN
+</a>
+
+</div>
+
+<div class="countdown">
+
+<div class="count-box">
+<span id="days">00</span>
+<small>Días</small>
+</div>
+
+<div class="count-box">
+<span id="hours">00</span>
+<small>Horas</small>
+</div>
+
+<div class="count-box">
+<span id="minutes">00</span>
+<small>Minutos</small>
+</div>
+
+<div class="count-box">
+<span id="seconds">00</span>
+<small>Segundos</small>
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="property">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Propiedad Destacada</h2>
+
+<p>
+Conoce esta residencia ideal para familias que buscan comodidad, amplitud y excelente ubicación en La Paz, Baja California Sur.
+</p>
+
+</div>
+
+<div class="features">
+
+<div class="feature-card">
+<i class="fa-solid fa-bed"></i>
+<h3>4 Recámaras</h3>
+<p>Espacios amplios y funcionales.</p>
+</div>
+
+<div class="feature-card">
+<i class="fa-solid fa-bath"></i>
+<h3>3 Baños</h3>
+<p>Diseño moderno y cómodo.</p>
+</div>
+
+<div class="feature-card">
+<i class="fa-solid fa-car"></i>
+<h3>Cochera Techada</h3>
+<p>Área segura y práctica.</p>
+</div>
+
+<div class="feature-card">
+<i class="fa-solid fa-ruler-combined"></i>
+<h3>Excelente Distribución</h3>
+<p>Ideal para convivencia familiar.</p>
+</div>
+
+</div>
+
+<div class="description">
+
+<p>
+Esta propiedad cuenta con estacionamiento techado y enrejado para un vehículo, área de asador con horno ideal para reuniones sociales, sala, comedor, cocina integral, recámara principal con baño completo, baño adicional para visitas y terraza.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="mapa">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Ubicación</h2>
+
+<p>
+Encuentra fácilmente la propiedad y agenda tu recorrido.
+</p>
+
+</div>
+
+<div class="map-container">
+
+<iframe
+src="https://maps.google.com/maps?q=Boulevard%20San%20Carlos%20266%20La%20Paz%20Baja%20California%20Sur&t=&z=15&ie=UTF8&iwloc=&output=embed"
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="form-section" id="confirmacion">
+
+<div class="container">
+
+<div class="form-wrapper">
+
+<div class="form-content">
+
+<h2>Confirma tu Asistencia</h2>
+
+<p>
+Completa tu registro para asistir al OPEN HOUSE y recibir información exclusiva de la propiedad.
+</p>
+
+<a
+href="https://wa.me/526121273033?text=Hola,%20deseo%20confirmar%20mi%20asistencia%20al%20Open%20House."
+target="_blank"
+class="btn btn-primary"
+>
+<i class="fa-brands fa-whatsapp"></i>
+CONFIRMAR POR WHATSAPP
+</a>
+
+</div>
+
+<div>
+
+<form
+class="premium-form"
+action="https://docs.google.com/forms/d/e/1FAIpQLSd8Dszl23mIHwwompnimdUnnHVZxD7gOKPUdvHWTgjzZyzysQ/formResponse"
+method="POST"
+target="hidden_iframe"
+>
+
+<h3>Registro de Asistencia</h3>
+
+<div class="input-group">
+<label>Nombre completo</label>
+<input type="text" name="entry.1427016321" required>
+</div>
+
+<div class="input-group">
+<label>Oficina / Inmobiliaria</label>
+<input type="text" name="entry.398868969" required>
+</div>
+
+<div class="input-group">
+<label>Teléfono</label>
+<input type="tel" name="entry.2024780180" required>
+</div>
+
+<div class="input-group">
+<label>Correo electrónico</label>
+<input type="email" name="entry.359552057" required>
+</div>
+
+<button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">
+<i class="fa-solid fa-paper-plane"></i>
+CONFIRMAR MI ASISTENCIA
+</button>
+
+<div class="success-message" id="success-message">
+✅ Gracias por confirmar tu asistencia.
+</div>
+
+</form>
+
+<iframe name="hidden_iframe" style="display:none;"></iframe>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="private-visit">
+
+<div class="container">
+
+<h2>Agenda tu Visita Privada</h2>
+
+<p>
+¿No puedes asistir al OPEN HOUSE? Agenda una visita personalizada.
+</p>
+
+<a
+href="https://wa.me/526121273033?text=Hola,%20deseo%20agendar%20una%20visita%20privada."
+target="_blank"
+class="btn btn-primary"
+>
+<i class="fa-brands fa-whatsapp"></i>
+AGENDAR VISITA
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div class="footer-brand">
+
+<h2>CENTURY 21 A&B</h2>
+
+<p>
+Especialistas en propiedades premium e inversión inmobiliaria en Baja California Sur.
+</p>
+
+</div>
+
+<div class="footer-links">
+
+<h3>Contacto</h3>
+
+<br>
+
+<a href="tel:+526121273033">
+Asesor/Broker: Carmen Duran
+</a>
+
+<a href="tel:+526121273033">
+(612) 127 3033
+</a>
+
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 CENTURY 21 A&B · Todos los derechos reservados.
+</div>
+
+</div>
+
+</footer>
+
+<a
+href="https://wa.me/526121273033?text=Hola,%20deseo%20confirmar%20mi%20asistencia%20al%20Open%20House."
+class="whatsapp-float"
+target="_blank"
+>
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+const countdownDate = new Date("May 23, 2026 10:00:00").getTime();
+
+setInterval(() => {
+
+const now = new Date().getTime();
+
+const distance = countdownDate - now;
+
+const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+
+const hours = Math.floor(
+(distance % (1000 * 60 * 60 * 24))
+/ (1000 * 60 * 60)
+);
+
+const minutes = Math.floor(
+(distance % (1000 * 60 * 60))
+/ (1000 * 60)
+);
+
+const seconds = Math.floor(
+(distance % (1000 * 60))
+/ 1000
+);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+},1000);
+
+document.querySelector('.premium-form').addEventListener('submit', function(){
+
+setTimeout(function(){
+
+document.getElementById('success-message').style.display = 'block';
+
+document.querySelector('.premium-form').reset();
+
+},1000);
+
+});
+
+</script>
+
+</body>
+</html>
